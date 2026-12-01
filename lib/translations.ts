@@ -5,7 +5,7 @@ export const translations = {
     nav: {
       events: 'Events',
       about: 'Über uns',
-      menus: 'Speisekarten',
+      menus: 'Speisekarte',
       gallery: 'Galerie',
       findUs: 'Anfahrt',
     },
@@ -78,7 +78,7 @@ export const translations = {
       },
     },
     menus: {
-      title: 'Speisekarten',
+      title: 'Speisekarte',
       headline: 'Unsere Speisekarte',
       subline: 'Entdecken Sie unsere kulinarische Auswahl',
       ctaButton: 'Hier geht\'s zur Speisekarte',
